@@ -1,0 +1,22 @@
+{
+  "name": "beautifulsoup4-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review BeautifulSoup code with an explicit parser and one query style \u2014 no auto-detected parsers, no None-chain crashes, no camelCase aliases.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "beautifulsoup4-consistency",
+      "description": "Write and review BeautifulSoup code with an explicit parser and one query style \u2014 no auto-detected parsers, no None-chain crashes, no camelCase aliases.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
